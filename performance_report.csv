@@ -1,0 +1,4 @@
+Metric,Before Optimization,After Optimization
+Execution Time,0.9983,0.0829
+Total Revenue,25080551824.0,25080551824.0
+Filtered Rows,24874.0,24874.0
